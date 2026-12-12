@@ -5,7 +5,7 @@
     <p align=center><sub>hi there! my name is china but most people just call me fuso ^_^</sup>
     <p align=center><sub>i'm a boy from south england who really loves silly things like composers, history, warships, hetalia, simians, heraldry, and countless other topics! hetalia and composers (especially chopin) are my main interests at the moment though :) and i'm getting into touhou as of late!</sup><br><br>
     <p align=center><sub>even though i'm a really socially awkward person, i love to make new friends, especially if we share interests or sit in the same area!! i'm at the exact same spot every time i play pt so i shouldn't be too hard to find :)</sup>
-    <p align=center><sub>i don't rlly have a dni aside from the usual t.r.a.s.h and a few select fandoms (classicaloid, azur lane, kantai collection)..... but otherwise i wouldn't consider myself a very judgemental person so you can talk to me about watever makes you happy ^_^</sup>
+    <p align=center><sub>i don't rlly have much of a dni aside from the usual t.r.a.s.h and a few select fandoms (classicaloid, azur lane, kantai collection)..... but otherwise i wouldn't consider myself a very judgemental person so you can talk to me about watever makes you happy ^_^</sup>
 </div>
 
 <hr>
